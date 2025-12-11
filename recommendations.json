@@ -1,0 +1,517 @@
+[
+  {
+    "id": 1,
+    "description": "Femme, 29 ans, cheveux bruns, peau claire, 1m70, consultante financière, silhouette rectangle.",
+    "style_vestimentaire": "Chic minimaliste — couleurs : marine, blanc, taupe.",
+    "peronal_shopper_emails": [
+      "clara.minimalist@stylia.fr",
+      "expert.chic@wardrobepro.com"
+    ],
+    "vetements": [
+      "pantalon droit taille haute",
+      "blazer structuré",
+      "blouse soie blanche",
+      "mocassins vernis"
+    ],
+    "marques": [
+      "The Row",
+      "Sandro",
+      "Chanel",
+      "COS"
+    ]
+  },
+  {
+    "id": 2,
+    "description": "Homme, 38 ans, cheveux noirs, peau mate, 1m82, chef de projet IT, silhouette athlétique.",
+    "style_vestimentaire": "Business casual moderne — couleurs : gris anthracite, bleu profond.",
+    "peronal_shopper_emails": [
+      "style.moderne@menscoach.fr",
+      "techwear.pro@fashionguide.eu"
+    ],
+    "vetements": [
+      "chemise oxford",
+      "chino élégant",
+      "veste déstructurée",
+      "derbies sobres"
+    ],
+    "marques": [
+      "Zegna",
+      "A.P.C.",
+      "COS",
+      "Hugo Boss"
+    ]
+  },
+  {
+    "id": 3,
+    "description": "Femme, 24 ans, cheveux blonds, teint clair, 1m63, étudiante en communication, style tendance.",
+    "style_vestimentaire": "Trendy urbain — couleurs : rose poudré, blanc, denim clair.",
+    "peronal_shopper_emails": [
+      "tendance.girl@fashionlab.com",
+      "urban.chic@styleadvice.fr"
+    ],
+    "vetements": [
+      "jean mom taille haute",
+      "crop top élégant",
+      "blazer oversize",
+      "sneakers mode"
+    ],
+    "marques": [
+      "Zara Premium",
+      "Maje",
+      "Acne Studios",
+      "Jacquemus"
+    ]
+  },
+  {
+    "id": 4,
+    "description": "Homme, 50 ans, cheveux gris, peau claire, 1m78, directeur commercial.",
+    "style_vestimentaire": "Business classique premium — bleu marine, bordeaux.",
+    "peronal_shopper_emails": [
+      "executive.style@elitewardrobe.fr"
+    ],
+    "vetements": [
+      "costume 2 pièces",
+      "chemise popeline",
+      "cravate soie",
+      "chaussures Richelieu"
+    ],
+    "marques": [
+      "Hugo Boss",
+      "Loro Piana",
+      "Zegna",
+      "Cerruti"
+    ]
+  },
+  {
+    "id": 5,
+    "description": "Femme, 41 ans, cheveux roux, peau claire, 1m72, architecte.",
+    "style_vestimentaire": "Élégance artistique — couleurs : vert sapin, ocre.",
+    "peronal_shopper_emails": [
+      "artistic.elegance@creastylist.com"
+    ],
+    "vetements": [
+      "robe portefeuille",
+      "manteau long structuré",
+      "bottes cuir premium"
+    ],
+    "marques": [
+      "Chloé",
+      "Celine",
+      "Isabel Marant",
+      "Max Mara"
+    ]
+  },
+  {
+    "id": 6,
+    "description": "Homme, 27 ans, cheveux châtains, peau olive, 1m74, développeur freelance.",
+    "style_vestimentaire": "Casual moderne — couleurs : beige, olive, crème.",
+    "peronal_shopper_emails": [
+      "casual.men@stylecoach.eu",
+      "relaxed.look@fashionmentor.fr"
+    ],
+    "vetements": [
+      "t-shirt boxy",
+      "cargo pants",
+      "hoodie premium",
+      "sneakers blanches"
+    ],
+    "marques": [
+      "A-COLD-WALL*",
+      "Nike Tech",
+      "Uniqlo U",
+      "Off-White"
+    ]
+  },
+  {
+    "id": 7,
+    "description": "Femme, 55 ans, cheveux gris courts, peau mate, 1m60, médecin.",
+    "style_vestimentaire": "Confort chic — couleurs : bleu glacier, prune.",
+    "peronal_shopper_emails": [
+      "comfort.chic@stylistcare.fr"
+    ],
+    "vetements": [
+      "pull cachemire",
+      "pantalon fluide",
+      "mocassins souples",
+      "manteau léger"
+    ],
+    "marques": [
+      "Loro Piana",
+      "Max Mara Weekend",
+      "Uniqlo Premium",
+      "Cyrillus"
+    ]
+  },
+  {
+    "id": 8,
+    "description": "Homme, 32 ans, cheveux blonds, peau claire, 1m85, photographe indépendant.",
+    "style_vestimentaire": "Casual creatif — noir, blanc, gris.",
+    "peronal_shopper_emails": [
+      "creative.men@modestudio.fr"
+    ],
+    "vetements": [
+      "pantalon ample",
+      "t-shirt oversized",
+      "veste en denim noir",
+      "boots minimalistes"
+    ],
+    "marques": [
+      "Rick Owens",
+      "Y-3",
+      "COS",
+      "AllSaints"
+    ]
+  },
+  {
+    "id": 9,
+    "description": "Femme, 36 ans, cheveux noirs, peau mate, 1m67, entrepreneure.",
+    "style_vestimentaire": "Luxueux structuré — noir, doré, crème.",
+    "peronal_shopper_emails": [
+      "luxury.advice@elitefashion.fr"
+    ],
+    "vetements": [
+      "tailleur jupe",
+      "chemise satinée",
+      "sandales à talons",
+      "sac premium"
+    ],
+    "marques": [
+      "Chanel",
+      "Balmain",
+      "Givenchy",
+      "Sandro"
+    ]
+  },
+  {
+    "id": 10,
+    "description": "Homme, 22 ans, cheveux bruns, peau claire, 1m70, étudiant en arts.",
+    "style_vestimentaire": "Avant-garde artistique — coupe asymétrique, couleurs noir, argent.",
+    "peronal_shopper_emails": [
+      "arty.men@fashionexperts.eu"
+    ],
+    "vetements": [
+      "pantalon large",
+      "pull déstructuré",
+      "baskets futuristes"
+    ],
+    "marques": [
+      "Issey Miyake",
+      "Maison Margiela",
+      "Comme des Garçons",
+      "Yohji Yamamoto"
+    ]
+  },
+  {
+    "id": 11,
+    "description": "Femme, 30 ans, cheveux châtains foncés, peau claire, 1m75, avocate.",
+    "style_vestimentaire": "Chic professionnel épuré — bleu nuit, champagne.",
+    "peronal_shopper_emails": [
+      "legal.elegance@wardrobementor.fr"
+    ],
+    "vetements": [
+      "robe crayon",
+      "blazer cintré",
+      "pumps cuir",
+      "sac structuré"
+    ],
+    "marques": [
+      "Boss",
+      "Celine",
+      "The Row",
+      "Reiss"
+    ]
+  },
+  {
+    "id": 12,
+    "description": "Homme, 47 ans, cheveux poivre et sel, peau claire, 1m81, professeur.",
+    "style_vestimentaire": "Casual intellectuel — bordeaux, brun, beige.",
+    "peronal_shopper_emails": [
+      "intello.style@fashionguide.fr"
+    ],
+    "vetements": [
+      "pull col châle",
+      "velours côtelé",
+      "desert boots",
+      "chemise flanelle"
+    ],
+    "marques": [
+      "A.P.C.",
+      "Uniqlo",
+      "Carhartt WIP",
+      "Sébago"
+    ]
+  },
+  {
+    "id": 13,
+    "description": "Femme, 22 ans, cheveux blonds, peau claire, 1m61, influenceuse mode.",
+    "style_vestimentaire": "Fashionista glamour — rose poudré, blanc, doré.",
+    "peronal_shopper_emails": [
+      "glam.style@trendexperts.com"
+    ],
+    "vetements": [
+      "robe satin",
+      "blazer crop",
+      "sandales talons fins"
+    ],
+    "marques": [
+      "Balenciaga",
+      "Chanel",
+      "Zara",
+      "Self-Portrait"
+    ]
+  },
+  {
+    "id": 14,
+    "description": "Homme, 29 ans, cheveux roux, peau claire, 1m80, ingénieur.",
+    "style_vestimentaire": "Smart casual — bleu clair, gris, vert sauge.",
+    "peronal_shopper_emails": [
+      "smartcasual@mensadvisor.fr"
+    ],
+    "vetements": [
+      "chemise casual",
+      "jean brut",
+      "pull col rond",
+      "sneakers en cuir"
+    ],
+    "marques": [
+      "COS",
+      "A.P.C.",
+      "Lacoste",
+      "Reiss"
+    ]
+  },
+  {
+    "id": 15,
+    "description": "Femme, 48 ans, cheveux noirs, peau foncée, 1m69, cadre supérieure.",
+    "style_vestimentaire": "Élégance puissante — violet profond, or, noir.",
+    "peronal_shopper_emails": [
+      "executive.women@deluxestyling.eu"
+    ],
+    "vetements": [
+      "robe drapée",
+      "pantalon taille haute",
+      "bijoux statement"
+    ],
+    "marques": [
+      "Givenchy",
+      "Max Mara",
+      "Chanel",
+      "Roland Mouret"
+    ]
+  },
+  {
+    "id": 16,
+    "description": "Homme, 26 ans, cheveux blonds, peau claire, 1m76, vendeur retail.",
+    "style_vestimentaire": "Streetwear premium — gris, noir, kaki.",
+    "peronal_shopper_emails": [
+      "street.premium@urbanmentor.fr"
+    ],
+    "vetements": [
+      "hoodie oversized",
+      "cargo technique",
+      "sneakers montantes"
+    ],
+    "marques": [
+      "Stone Island",
+      "Nike",
+      "Fear of God",
+      "Adidas Originals"
+    ]
+  },
+  {
+    "id": 17,
+    "description": "Femme, 33 ans, cheveux bouclés bruns, peau mate, 1m65, psychologue.",
+    "style_vestimentaire": "Soft casual — beige, terracotta, bleu pastel.",
+    "peronal_shopper_emails": [
+      "soft.style@stylistadvice.eu"
+    ],
+    "vetements": [
+      "robe fluide",
+      "gilet long",
+      "baskets sobres"
+    ],
+    "marques": [
+      "Sessùn",
+      "Mango Premium",
+      "Massimo Dutti",
+      "Celine"
+    ]
+  },
+  {
+    "id": 18,
+    "description": "Homme, 60 ans, cheveux gris, peau claire, 1m79, retraité actif.",
+    "style_vestimentaire": "Casual élégant — bleu clair, sable.",
+    "peronal_shopper_emails": [
+      "senior.style@fashionguide.com"
+    ],
+    "vetements": [
+      "polo premium",
+      "pantalon coton léger",
+      "veston casual"
+    ],
+    "marques": [
+      "Lacoste",
+      "Gant",
+      "Hackett London",
+      "Uniqlo"
+    ]
+  },
+  {
+    "id": 19,
+    "description": "Femme, 26 ans, cheveux noirs lisses, peau claire, 1m58, coiffeuse.",
+    "style_vestimentaire": "Chic dynamique — rouge, noir, blanc.",
+    "peronal_shopper_emails": [
+      "dynamic.chic@modeexperts.fr"
+    ],
+    "vetements": [
+      "robe trapèze",
+      "bottines cuir",
+      "veste courte cintrée"
+    ],
+    "marques": [
+      "Maje",
+      "Sandro",
+      "Chanel Beauty Fashion",
+      "Zara Studio"
+    ]
+  },
+  {
+    "id": 20,
+    "description": "Homme, 34 ans, cheveux bruns, peau olive, 1m88, chef cuisinier.",
+    "style_vestimentaire": "Casual robuste — bleu indigo, brun, anthracite.",
+    "peronal_shopper_emails": [
+      "robust.style@menscoach.eu"
+    ],
+    "vetements": [
+      "denim brut",
+      "chemise épaisse",
+      "boots cuir"
+    ],
+    "marques": [
+      "Carhartt WIP",
+      "Levi’s Premium",
+      "AllSaints",
+      "A.P.C."
+    ]
+  },
+  {
+    "id": 21,
+    "description": "Femme, 32 ans, cheuveux châtains, teint clair, 1m68, silhouette en sablier, travaille comme avocate (look formel mais moderne).",
+    "style_vestimentaire": "Chic professionnel moderne — tailleurs cintrés, palette neutre (noir, beige, bleu marine) avec touches bordeaux.",
+    "peronal_shopper_emails": [
+      "clara.dupont@stylia-consult.com",
+      "elegance.pro@personalshopper.fr",
+      "marie.lestyle@wardrobe-experts.com"
+    ],
+    "vetements": [
+      "tailleur pantalon cintré",
+      "chemisiers soie ou satin crème",
+      "robe crayon midi",
+      "manteau long camel",
+      "escarpins noirs minimalistes"
+    ],
+    "marques": [
+      "Chanel",
+      "Max Mara",
+      "Sandro",
+      "The Row",
+      "Hugo Boss"
+    ]
+  },
+  {
+    "id": 22,
+    "description": "Homme, 45 ans, cheuveux noirs, peau matte, 1m80, sportif, manager en entreprise tech (look business casual).",
+    "style_vestimentaire": "Business casual haut de gamme — tons bleu, gris anthracite, kaki; matières techniques premium.",
+    "peronal_shopper_emails": [
+      "style.homme@tailoredadvice.com",
+      "luc.martin@mensfashioncoach.fr",
+      "adrian.silhouette@lookconsulting.eu"
+    ],
+    "vetements": [
+      "pantalon chino structuré",
+      "chemise oxford ajustée",
+      "pull col roulé fin",
+      "veste déstructurée en laine",
+      "sneakers premium blanches"
+    ],
+    "marques": [
+      "COS",
+      "A.P.C.",
+      "Loro Piana",
+      "Acne Studios",
+      "Zegna"
+    ]
+  },
+  {
+    "id": 23,
+    "description": "Femme, 27 ans, cheveux blond platine, peau très claire, 1m72, créative (graphiste), style recherchant originalité.",
+    "style_vestimentaire": "Avant-garde minimaliste — noir, blanc, argent, coupes asymétriques.",
+    "peronal_shopper_emails": [
+      "kaya.avantgarde@stylistlab.io",
+      "vision.mode@artwear.eu",
+      "aline.creative@personalstyle.fr"
+    ],
+    "vetements": [
+      "robes géométriques monochromes",
+      "veste oversize structurée",
+      "bottes montantes minimalistes",
+      "pantalon large fluide noir",
+      "top asymétrique"
+    ],
+    "marques": [
+      "Issey Miyake",
+      "Maison Margiela",
+      "Rick Owens",
+      "Helmut Lang",
+      "Y-3"
+    ]
+  },
+  {
+    "id": 24,
+    "description": "Homme, 30 ans, cheuveux châtains clairs, peau claire, 1m75, étudiant en design, look streetwear premium.",
+    "style_vestimentaire": "Streetwear sophistiqué — beige, olive, crème, layering.",
+    "peronal_shopper_emails": [
+      "street.premium@lookexperts.fr",
+      "noah.style@urbanfashionlab.com",
+      "expert.sneakers@wardrobestudio.eu"
+    ],
+    "vetements": [
+      "hoodie oversize premium",
+      "cargo pants structurés",
+      "t-shirt boxy blanc",
+      "veste bomber courte",
+      "sneakers édition limitée"
+    ],
+    "marques": [
+      "Off-White",
+      "Stone Island",
+      "A-COLD-WALL*",
+      "Nike Tech",
+      "Fear of God Essentials"
+    ]
+  },
+  {
+    "id": 25,
+    "description": "Femme, 52 ans, cheveux bruns foncés, peau olive, 1m65, cadre dirigeante cherchant élégance mature et confortable.",
+    "style_vestimentaire": "Élégance intemporelle — tons chauds (brique, camel, chocolat), lignes épurées.",
+    "peronal_shopper_emails": [
+      "elise.tendance@prestigestyle.fr",
+      "madame.elegance@couturecoach.com",
+      "premium.advice@imageconsult.eu"
+    ],
+    "vetements": [
+      "manteau laine ceinturé",
+      "pantalon large en crêpe",
+      "blouse satinée bronze",
+      "robe portefeuille sophistiquée",
+      "mocassins en cuir haut de gamme"
+    ],
+    "marques": [
+      "Max Mara",
+      "Chloé",
+      "Claudie Pierlot",
+      "Reiss",
+      "Celine"
+    ]
+  }
+]

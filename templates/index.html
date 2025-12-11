@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="glass-card">
+    <form action="/process" method="POST" enctype="multipart/form-data" onsubmit="showLoader()">
+        <label class="upload-area" for="photo-input">
+            <span class="upload-icon">📸</span>
+            <div id="file-label">Drop your photo here or click to browse</div>
+            <div style="font-size: 0.9rem; color: #64748b; margin-top: 0.5rem;">Supports JPG, PNG</div>
+        </label>
+        <input type="file" id="photo-input" name="photo" accept="image/*" required onchange="updateFileName(this)">
+
+        <div style="margin-bottom: 1rem; font-weight: 600;">Tell us about yourself</div>
+        <textarea name="description"
+            placeholder="E.g., I'm a software engineer looking for a smart casual wardrobe update. I prefer comfortable fabrics and neutral colors..."
+            required></textarea>
+
+        <button type="submit" class="btn-primary">Find My Style</button>
+    </form>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+    function updateFileName(input) {
+        const label = document.getElementById('file-label');
+        if (input.files && input.files[0]) {
+            label.textContent = "Selected: " + input.files[0].name;
+            label.style.color = "#38bdf8";
+        }
+    }
+</script>
+{% endblock %}

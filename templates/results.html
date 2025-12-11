@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="glass-card analysis-section">
+    <h2 style="margin-top: 0; color: var(--accent-color);">AI Analysis</h2>
+    <div class="analysis-content">
+        <div class="user-photo-container">
+            <img src="{{ user_photo }}" alt="Uploaded Photo" class="user-photo">
+        </div>
+        <div class="generated-desc">
+            <h3>Visual Profile</h3>
+            {{ analysis | replace('\n', '<br>') | safe }}
+        </div>
+    </div>
+</div>
+
+<h2 style="margin-bottom: 2rem;">Recommended Profiles</h2>
+
+<div class="recommendations-grid">
+    {% for rec in recommendations %}
+    <div class="rec-card">
+        <span class="rec-score">{{ "%.0f"|format(rec.score * 100) }}% Match</span>
+        <h3 class="rec-title">Style ID #{{ rec.doc.id }}</h3>
+        <p style="font-size: 0.9rem; color: #cbd5e1; margin-bottom: 1rem;">{{ rec.doc.description }}</p>
+
+        <h3>Style</h3>
+        <li style="margin-bottom: 1rem;">{{ rec.doc.style_vestimentaire }}</li>
+
+        <h3>Brands</h3>
+        <ul>
+            {% for brand in rec.doc.marques %}
+            <li>• {{ brand }}</li>
+            {% endfor %}
+        </ul>
+
+        <h3>Essential Items</h3>
+        <ul>
+            {% for item in rec.doc.vetements %}
+            <li>• {{ item }}</li>
+            {% endfor %}
+        </ul>
+
+        <h3>Personal Shoppers</h3>
+        <ul>
+            {% for email in rec.doc.peronal_shopper_emails %}
+            <li><a href="mailto:{{ email }}" class="email-link">✉ {{ email }}</a></li>
+            {% endfor %}
+        </ul>
+    </div>
+    {% endfor %}
+</div>
+
+<div style="text-align: center; margin-top: 3rem;">
+    <a href="/" class="btn-primary" style="display: inline-block; width: auto; text-decoration: none;">Try New
+        Search</a>
+</div>
+{% endblock %}
